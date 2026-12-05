@@ -1,0 +1,12 @@
+/obj/
+/bin/
+*.sqlite3
+*.sqlite3-*
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+*.parent.lock
+*.obj
+*.lib
+*.exp
