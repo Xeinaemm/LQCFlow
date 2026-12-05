@@ -4,7 +4,9 @@
 
 LQCFlow computes primordial perturbations in flat FLRW GR and an effective hybrid LQC bounce. The current inflation baseline uses the T-model potential. Physical constants and numerical settings are fixed by the compiled defaults; SQLite stores task registries, checkpoint results, and derived products.
 
-C algorithms and whole workflow is on average 70 to 100 times faster than native implementations in Python or libraries such as SciPy or CAMB. However, not everything has been migrated yet and there are performance bottlenecks and accuracy anomalies.
+C algorithms and whole workflow is on average 70 to 100 times faster than native implementations in Python or libraries such as SciPy or CAMB. However, not everything has been migrated yet and there are performance bottlenecks and accuracy anomalies or lack of full data center support.
+
+After done with porting. I will add CUDA support and permutation mechanisms, which will allow for the exploration of various equations and constants, as well as the automatic generation of studies in real time. This will allow researchers or artificial intelligence models to simulate and check physical phenomena in just a few minutes.
 
 ## Model and registry
 
@@ -91,7 +93,7 @@ CAMB parity also requires the remaining background and recombination options,
 high-resolution scalar evolution, vectors, tensors, lensing, matter transfer,
 nonlinear power, source windows and 21 cm calculations.
 See the [CAMB 1.6.6 source](https://github.com/cmbant/CAMB/tree/1.6.6)
-and [license](tools/native-camb/CAMB-LICENCE.txt).
+and [license](.tools/native-camb/CAMB-LICENCE.txt).
 
 After a production run is complete, `lqcflow cmb --run <name>-modes` projects
 its selected LQC and matched GR primordial spectra through the CAMB reference
